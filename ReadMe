@@ -1,0 +1,118 @@
+Amazon Automation Framework
+
+A Selenium WebDriver automation framework built with Java, Maven, and TestNG.
+
+## Features
+
+- Selenium WebDriver
+- TestNG execution
+- Maven build management
+- Configuration through properties file
+- Parallel execution support
+- Amazon product search automation
+
+---
+
+## Tech Stack
+
+- Java 17
+- Selenium 4
+- TestNG 7
+- Maven
+- WebDriverManager
+
+
+## Project Structure
+
+```text
+src
+├── main
+│   └── java
+│       ├── Amazon.java
+│       └── ConfigReader.java
+│
+└── test
+    ├── java
+    │   ├── Iphone.java
+    │   └── Galaxy.java
+    │
+    └── resources
+        └── config.properties
+```
+
+## Configuration
+
+Update product details in:
+
+```properties
+src/test/resources/config.properties
+```
+
+Example:
+
+```properties
+url=https://www.amazon.in
+
+iphoneSearch=iphone 16
+iphoneDescription=iPhone 16 Plus 256 GB
+
+galaxySearch=Samsung Galaxy
+galaxyDescription=Galaxy F07 (Green, 64 GB) (4 GB RAM)
+```
+
+---
+
+## Running Tests
+
+Execute all tests:
+
+```bash
+mvn clean test
+```
+
+Run TestNG suite:
+
+```bash
+mvn test
+```
+
+---
+
+## Parallel Execution
+
+Configured through:
+
+```xml
+testng.xml
+```
+
+```xml
+<suite name="ParallelSuite"
+       parallel="classes"
+       thread-count="2">
+```
+
+---
+
+## Test Scenarios
+
+### iPhone Test
+
+1. Open Amazon
+2. Search iPhone
+3. Locate product
+4. Add to Cart
+5. Print product price
+
+### Galaxy Test
+
+1. Open Amazon
+2. Search Samsung Galaxy
+3. Locate product
+4. Add to Cart
+5. Print product price
+
+---
+
+## Author
+Prabhat Jha

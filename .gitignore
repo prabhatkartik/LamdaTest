@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Mac
+.DS_Store
+__MACOSX/
+
+# Logs
+*.log
+
+# OS Files
+Thumbs.db
